@@ -1,0 +1,2 @@
+# evil-chatgpt
+chatgpt evil
